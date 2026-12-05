@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-labelledby="title desc">
+<title id="title">Jônatas José — Creative Developer</title><desc id="desc">Desenvolvedor Full Stack Júnior e criador de personagens. Código, design e universos criativos. Banner com estética de site e cores ciano, violeta e rosa.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10182b"/><stop offset=".6" stop-color="#111327"/><stop offset="1" stop-color="#231535"/></linearGradient>
+<linearGradient id="rainbow"><stop stop-color="#38bdf8"/><stop offset=".36" stop-color="#818cf8"/><stop offset=".7" stop-color="#c084fc"/><stop offset="1" stop-color="#fb7185"/></linearGradient>
+<radialGradient id="orb"><stop stop-color="#7c3aed" stop-opacity=".3"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9fa8db" stroke-opacity=".045"/></pattern>
+</defs>
+<rect x="1" y="1" width="1278" height="618" rx="24" fill="url(#bg)" stroke="#38405d"/>
+<rect x="2" y="64" width="1276" height="554" rx="24" fill="url(#grid)"/>
+<path d="M24 64H1256" stroke="#343b55"/>
+<circle cx="35" cy="33" r="6" fill="#fb7185"/><circle cx="57" cy="33" r="6" fill="#fbbf24"/><circle cx="79" cy="33" r="6" fill="#4ade80"/>
+<rect x="455" y="16" width="370" height="33" rx="10" fill="#1c233a"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="640" y="38" text-anchor="middle" fill="#aebbd3" font-size="13" letter-spacing="1">github.com / Kalebreus</text>
+<rect x="48" y="98" width="46" height="46" rx="13" fill="url(#rainbow)"/><text x="71" y="129" text-anchor="middle" fill="#0c1020" font-size="24" font-weight="800">JJ</text>
+<text x="109" y="127" fill="#f1f5f9" font-size="16" letter-spacing="2">KALEBREUS<tspan fill="#c084fc">.DEV</tspan></text>
+<text x="863" y="125" fill="#aebbd3" font-size="13" letter-spacing="1">CODE</text><text x="964" y="125" fill="#aebbd3" font-size="13" letter-spacing="1">DESIGN</text><text x="1080" y="125" fill="#67e8f9" font-size="13" letter-spacing="1">CREATE ↗</text>
+<rect x="48" y="191" width="350" height="31" rx="15" fill="#24314a"/><circle cx="66" cy="207" r="4" fill="#67e8f9"/><text x="80" y="212" fill="#b3dff3" font-size="11" letter-spacing="2">FULL STACK JR. + CHARACTER CREATOR</text>
+<text x="43" y="302" fill="#f5f3ff" font-size="77" font-weight="800" letter-spacing="-3">Jônatas José<tspan fill="#c084fc">.</tspan></text>
+<text x="48" y="354" fill="url(#rainbow)" font-size="35" font-weight="700" letter-spacing="-.5">Código. Design. Universos.</text>
+<text x="48" y="401" fill="#b6c2d7" font-size="20">Transformando ideias em experiências digitais</text>
+<text x="48" y="433" fill="#b6c2d7" font-size="20">e personagens com personalidade.</text>
+<rect x="48" y="468" width="211" height="46" rx="12" fill="url(#rainbow)"/><text x="153" y="497" text-anchor="middle" fill="#0e1224" font-size="14" font-weight="800">EXPLORE MEU TRABALHO ↓</text>
+<text x="281" y="497" fill="#c4b5fd" font-size="14">APRENDER · CONSTRUIR · IMAGINAR</text>
+<path d="M48 554H1232" stroke="#38405d"/>
+<text x="48" y="588" fill="#7f92b2" font-size="12" letter-spacing="2">WEB DEVELOPMENT</text><text x="370" y="588" fill="#7f92b2" font-size="12" letter-spacing="2">CREATIVE THINKING</text><text x="730" y="588" fill="#7f92b2" font-size="12" letter-spacing="2">CHARACTER DESIGN</text><text x="1232" y="588" text-anchor="end" fill="#67e8f9" font-size="12">&lt; / &gt;</text>
+<circle cx="1015" cy="325" r="220" fill="url(#orb)"/>
+<g transform="translate(1005 303)">
+<circle r="129" fill="none" stroke="#5d4789" stroke-width="1"/><circle r="154" fill="none" stroke="#38405d" stroke-dasharray="3 12"/>
+<ellipse rx="186" ry="71" transform="rotate(-38)" fill="none" stroke="url(#rainbow)" stroke-width="2"/>
+<path d="M-60-61L0-94 60-61 67 18 34 75 0 94-34 75-67 18Z" fill="#161d36" stroke="url(#rainbow)" stroke-width="3"/>
+<path d="M-60-61L-25-30 0-53 25-30 60-61M-25-30L-44 0-22 37 0 53 22 37 44 0 25-30M0-94V-53M0 53V94" fill="none" stroke="#8b7dc7" stroke-opacity=".5"/>
+<path d="M-43-5L-10 4-32 14ZM43-5L10 4 32 14Z" fill="#67e8f9"/><path d="M-14 40H14" stroke="#f9a8d4" stroke-width="3"/>
+<circle cx="139" cy="-95" r="6" fill="#67e8f9"><animate attributeName="opacity" values="0.35;1;0.35" dur="4s" repeatCount="indefinite"/></circle><circle cx="-144" cy="73" r="5" fill="#fb7185"/>
+</g>
+<rect x="805" y="424" width="386" height="90" rx="14" fill="#131a30" stroke="#485473"/>
+<text x="825" y="453" fill="#c084fc" font-family="monospace" font-size="14">const <tspan fill="#67e8f9">creator</tspan><tspan fill="#e2e8f0"> = {</tspan></text>
+<text x="845" y="478" fill="#aebbd3" font-family="monospace" font-size="13">code: <tspan fill="#86efac">true</tspan>, imagination: <tspan fill="#fcd34d">Infinity</tspan></text>
+<text x="825" y="500" fill="#e2e8f0" font-family="monospace" font-size="14">};</text>
+</g></svg>
