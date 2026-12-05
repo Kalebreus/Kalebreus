@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-labelledby="title desc">
+<title id="title">Jônatas José — Código e Universos</title><desc id="desc">Desenvolvedor Full Stack Júnior e criador de personagens. Identidade geométrica em verde e violeta sobre fundo escuro.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101521"/><stop offset="1" stop-color="#080B12"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#B8FF65"/><stop offset="1" stop-color="#71E9CD"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/></pattern>
+</defs>
+<rect width="1280" height="480" rx="24" fill="url(#bg)"/><rect width="1280" height="480" rx="24" fill="url(#grid)"/>
+<path d="M0 1H1280" stroke="#B8FF65" stroke-width="3"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="56" y="45" width="42" height="42" rx="10" fill="#B8FF65"/><text x="77" y="73" text-anchor="middle" font-size="22" font-weight="800" fill="#101521">JJ</text>
+<text x="112" y="72" fill="#E4E8EF" font-size="16" letter-spacing="4">KALEBREUS / CREATIVE DEV</text>
+<text x="56" y="160" fill="#B8FF65" font-size="15" letter-spacing="5">DESENVOLVIMENTO + IMAGINAÇÃO</text>
+<text x="51" y="242" fill="#F4F6FA" font-size="76" font-weight="800" letter-spacing="-3">Jônatas José<tspan fill="#B8FF65">.</tspan></text>
+<text x="56" y="292" fill="#B2BDCF" font-size="24">Código que constrói. Ideias que ganham vida.</text>
+<rect x="56" y="326" width="250" height="40" rx="20" fill="#B8FF65" fill-opacity=".09" stroke="#B8FF65" stroke-opacity=".4"/><text x="181" y="352" text-anchor="middle" fill="#D5F8B5" font-size="15">DESENVOLVEDOR FULL STACK JR.</text>
+<rect x="318" y="326" width="235" height="40" rx="20" fill="#B59AFF" fill-opacity=".09" stroke="#B59AFF" stroke-opacity=".4"/><text x="435" y="352" text-anchor="middle" fill="#D6C6FF" font-size="15">CRIADOR DE PERSONAGENS</text>
+<path d="M56 411H1224" stroke="#293140"/><text x="56" y="443" fill="#7C8BA3" font-size="13" letter-spacing="3">01 / APRENDER</text><text x="280" y="443" fill="#7C8BA3" font-size="13" letter-spacing="3">02 / CONSTRUIR</text><text x="523" y="443" fill="#7C8BA3" font-size="13" letter-spacing="3">03 / IMAGINAR</text>
+<text x="1224" y="443" text-anchor="end" fill="#B8FF65" font-size="13" letter-spacing="2">CÓDIGO &amp; UNIVERSOS</text>
+</g>
+<g transform="translate(1000 219)" fill="none">
+<circle r="142" stroke="#293140"/><circle r="112" stroke="#B59AFF" stroke-opacity=".4" stroke-dasharray="4 12"/>
+<ellipse rx="162" ry="63" transform="rotate(-38)" stroke="#B8FF65" stroke-opacity=".6"/>
+<path d="M-72-75L0-112 72-75 79 20 42 87 0 109-42 87-79 20Z" fill="#151B29" stroke="#B59AFF" stroke-width="2"/>
+<path d="M-72-75L-32-40 0-66 32-40 72-75M-32-40L-53 0-26 44 0 61 26 44 53 0 32-40M0-66V-112M0 61V109" stroke="#B59AFF" stroke-opacity=".5"/>
+<path d="M-52-8L-14 4-40 14ZM52-8L14 4 40 14Z" fill="#B8FF65" stroke="#B8FF65"/>
+<path d="M-17 47H17" stroke="#71E9CD" stroke-width="3"/>
+<circle cx="126" cy="-107" r="7" fill="#B8FF65" stroke="#101521" stroke-width="5"/><circle cx="-140" cy="85" r="5" fill="#B59AFF"/>
+<path d="M-190-123h18m-9-9v18M142 126h18m-9-9v18" stroke="#7C8BA3"/>
+</g></svg>
