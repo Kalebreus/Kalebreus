@@ -98,8 +98,8 @@ Quero explorar páginas interativas para personagens, narrativas digitais e proj
 <!-- ACTIVITY:START -->
 | Indicador | Total |
 | :--- | ---: |
-| Contribuições nos últimos 365 dias | **239** |
-| Contribuições nos últimos 30 dias | **173** |
+| Contribuições nos últimos 365 dias | **240** |
+| Contribuições nos últimos 30 dias | **174** |
 | Dias com atividade nos últimos 365 dias | **30** |
 | Maior número de contribuições em um dia nesse período | **29** |
 
