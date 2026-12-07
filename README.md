@@ -98,12 +98,12 @@ Quero explorar páginas interativas para personagens, narrativas digitais e proj
 <!-- ACTIVITY:START -->
 | Indicador | Total |
 | :--- | ---: |
-| Contribuições nos últimos 365 dias | **244** |
-| Contribuições nos últimos 30 dias | **167** |
+| Contribuições nos últimos 365 dias | **246** |
+| Contribuições nos últimos 30 dias | **169** |
 | Dias com atividade nos últimos 365 dias | **31** |
 | Maior número de contribuições em um dia nesse período | **29** |
 
-<sub>Dados até 06/12/2026. Fonte: calendário de contribuições do GitHub. Atualização diária via GitHub Actions.</sub>
+<sub>Dados até 07/12/2026. Fonte: calendário de contribuições do GitHub. Atualização diária via GitHub Actions.</sub>
 <!-- ACTIVITY:END -->
 
 <p><a href="https://github.com/Kalebreus?tab=overview"><strong>Ver atividade no GitHub ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Kalebreus/Kalebreus/actions/workflows/profile-activity.yml">Acompanhar atualização do painel ↗</a></p>
