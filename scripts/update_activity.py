@@ -85,8 +85,16 @@ def render(days):
     for i, color in enumerate(COLORS):
         out.append(f'<rect x="{1062+i*21}" y="423" width="16" height="15" rx="3" fill="{color}"/>')
     out += ['<text x="1176" y="435" fill="#8e9db9" font-size="11">MAIS</text>', '</g></svg>']
+    # CSS/SVG only: GitHub README images cannot execute JavaScript.
+    # The final calendar stays visible after the one-shot intro. If animation
+    # is disabled or unsupported, the default is the complete calendar.
+    panel = '\n'.join(out)
+    panel = panel.replace('<g font-family="Arial, Helvetica, sans-serif">',
+                          '<g class="activity-data" font-family="Arial, Helvetica, sans-serif">', 1)
+    intro = (ROOT/'assets/miku-intro.svg').read_text()
+    panel = panel.removesuffix('</svg>') + intro + '</svg>\n'
     (ROOT/'assets').mkdir(exist_ok=True)
-    (ROOT/'assets/activity-dashboard.svg').write_text('\n'.join(out)+'\n')
+    (ROOT/'assets/activity-dashboard.svg').write_text(panel)
     readme = ROOT/'README.md'
     if readme.exists():
         table = f'''<!-- ACTIVITY:START -->
@@ -111,3 +119,4 @@ if __name__ == '__main__':
     parser.add_argument('--input', type=Path, help='Bootstrap from a public contribution-calendar JSON snapshot')
     args = parser.parse_args()
     render(json.loads(args.input.read_text())['contributions'] if args.input else fetch_days())
+

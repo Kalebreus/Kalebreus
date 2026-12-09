@@ -93,7 +93,10 @@ Quero explorar páginas interativas para personagens, narrativas digitais e proj
 <a name="atividade"></a>
 ## 04 / Meu ritmo no GitHub
 
-<a href="https://github.com/Kalebreus?tab=overview"><img src="./assets/activity-dashboard.svg" width="100%" alt="Painel com contribuições reais de Kalebreus: calendário, totais e dias de atividade. Os valores também estão na tabela abaixo." /></a>
+<a href="https://github.com/Kalebreus?tab=overview"><img src="./assets/activity-dashboard.svg" width="100%" alt="Hatsune Miku aparece e acena; em seguida, são revelados o calendário completo dos últimos 365 dias e os totais reais de contribuições de Kalebreus. Os valores também estão disponíveis na tabela abaixo." /></a>
+
+<details>
+<summary><strong>Ver os números do calendário em formato de tabela</strong></summary>
 
 <!-- ACTIVITY:START -->
 | Indicador | Total |
@@ -105,6 +108,8 @@ Quero explorar páginas interativas para personagens, narrativas digitais e proj
 
 <sub>Dados até 09/12/2026. Fonte: calendário de contribuições do GitHub. Atualização diária via GitHub Actions.</sub>
 <!-- ACTIVITY:END -->
+
+</details>
 
 <p><a href="https://github.com/Kalebreus?tab=overview"><strong>Ver atividade no GitHub ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Kalebreus/Kalebreus/actions/workflows/profile-activity.yml">Acompanhar atualização do painel ↗</a></p>
 
@@ -122,3 +127,4 @@ Quero explorar páginas interativas para personagens, narrativas digitais e proj
 </p>
 
 <p align="center"><sub><strong>JÔNATAS JOSÉ / KALEBREUS</strong><br>Código que constrói. Imaginação que cria universos.</sub></p>
+
