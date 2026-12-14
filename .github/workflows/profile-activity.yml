@@ -7,6 +7,8 @@ on:
     branches: [main]
     paths:
       - 'scripts/update_activity.py'
+      - 'scripts/miku_scene.py'
+      - 'assets/miku-sprites.svg'
       - 'assets/miku-intro.svg'
       - '.github/workflows/profile-activity.yml'
 permissions:
@@ -35,4 +37,5 @@ jobs:
             git commit -m 'chore: update GitHub activity dashboard'
             git push
           fi
+
 

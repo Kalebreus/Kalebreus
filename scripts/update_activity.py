@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 import re
 import urllib.request
+from miku_scene import decorate
 
 ROOT = Path(__file__).resolve().parents[1]
 COLORS = ['#202741', '#244f76', '#287fa3', '#37bcca', '#a5f3fc']
@@ -94,6 +95,7 @@ def render(days):
     intro = (ROOT/'assets/miku-intro.svg').read_text()
     panel = panel.removesuffix('</svg>') + intro + '</svg>\n'
     (ROOT/'assets').mkdir(exist_ok=True)
+    panel = decorate(panel, days, ROOT)
     (ROOT/'assets/activity-dashboard.svg').write_text(panel)
     readme = ROOT/'README.md'
     if readme.exists():
@@ -119,4 +121,5 @@ if __name__ == '__main__':
     parser.add_argument('--input', type=Path, help='Bootstrap from a public contribution-calendar JSON snapshot')
     args = parser.parse_args()
     render(json.loads(args.input.read_text())['contributions'] if args.input else fetch_days())
+
 
