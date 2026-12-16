@@ -11,13 +11,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dev-jonatas-jos%C3%A9-dos-santos-593b95398/"><img src="./assets/social-linkedin.svg" width="24%" alt="LinkedIn — conexões e carreira" /></a>
+  <a href="https://www.linkedin.com/in/jonatas-jose-132963456/"><img src="./assets/social-linkedin.svg" width="24%" alt="LinkedIn — conexões e carreira" /></a>
   <a href="https://www.instagram.com/jonathan_k310/"><img src="./assets/social-instagram.svg" width="24%" alt="Instagram @jonathan_k310 — personagens e processo" /></a>
   <a href="https://github.com/Kalebreus?tab=repositories"><img src="./assets/social-github.svg" width="24%" alt="GitHub — explorar meus repositórios" /></a>
   <a href="https://kalebreus.github.io/portfolio-one-piece/"><img src="./assets/social-portfolio.svg" width="24%" alt="Portfólio — visitar meu site" /></a>
 </p>
 
-<p align="center"><sub><a href="https://www.linkedin.com/in/dev-jonatas-jos%C3%A9-dos-santos-593b95398/">LinkedIn</a> · <a href="https://www.instagram.com/jonathan_k310/">Instagram</a> · <a href="https://github.com/Kalebreus?tab=repositories">Repositórios</a> · <a href="https://kalebreus.github.io/portfolio-one-piece/">Portfólio online</a></sub></p>
+<p align="center"><sub><a href="https://www.linkedin.com/in/jonatas-jose-132963456/">LinkedIn</a> · <a href="https://www.instagram.com/jonathan_k310/">Instagram</a> · <a href="https://github.com/Kalebreus?tab=repositories">Repositórios</a> · <a href="https://kalebreus.github.io/portfolio-one-piece/">Portfólio online</a></sub></p>
 
 <br>
 
@@ -118,10 +118,10 @@ Quero explorar páginas interativas para personagens, narrativas digitais e proj
 <a name="contato"></a>
 ## 05 / Conecte-se comigo
 
-<a href="https://www.linkedin.com/in/dev-jonatas-jos%C3%A9-dos-santos-593b95398/"><img src="./assets/web-contact.svg" width="100%" alt="Vamos construir algo com personalidade? Clique para conversar pelo LinkedIn." /></a>
+<a href="https://www.linkedin.com/in/jonatas-jose-132963456/"><img src="./assets/web-contact.svg" width="100%" alt="Vamos construir algo com personalidade? Clique para conversar pelo LinkedIn." /></a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dev-jonatas-jos%C3%A9-dos-santos-593b95398/"><img src="./assets/social-linkedin.svg" width="32%" alt="Conversar pelo LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/jonatas-jose-132963456/"><img src="./assets/social-linkedin.svg" width="32%" alt="Conversar pelo LinkedIn" /></a>
   <a href="https://www.instagram.com/jonathan_k310/"><img src="./assets/social-instagram.svg" width="32%" alt="Conhecer meu Instagram" /></a>
   <a href="https://kalebreus.github.io/portfolio-one-piece/"><img src="./assets/social-portfolio.svg" width="32%" alt="Visitar meu portfólio" /></a>
 </p>
