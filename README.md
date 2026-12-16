@@ -17,7 +17,7 @@
   <a href="https://kalebreus.github.io/portfolio-one-piece/"><img src="./assets/social-portfolio.svg" width="24%" alt="Portfólio — visitar meu site" /></a>
 </p>
 
-<p align="center"><sub><a href="https://www.linkedin.com/in/jonatas-jose-132963456/">LinkedIn</a> · <a href="https://www.instagram.com/jonathan_k310/">Instagram</a> · <a href="https://github.com/Kalebreus?tab=repositories">Repositórios</a> · <a href="https://kalebreus.github.io/portfolio-one-piece/">Portfólio online</a></sub></p>
+<p align="center"><sub><a href="https://www.linkedin.com/in/jonatas-jose-132963456/">LinkedIn</a> · <a href="https://www.instagram.com/jonathan_k310/">Instagram</a> · <a href="https://www.facebook.com/share/1CXzgRoDGe/">Facebook</a> · <a href="https://github.com/Kalebreus?tab=repositories">Repositórios</a> · <a href="https://kalebreus.github.io/portfolio-one-piece/">Portfólio online</a></sub></p>
 
 <br>
 
