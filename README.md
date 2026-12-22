@@ -101,12 +101,12 @@ Quero explorar páginas interativas para personagens, narrativas digitais e proj
 <!-- ACTIVITY:START -->
 | Indicador | Total |
 | :--- | ---: |
-| Contribuições nos últimos 365 dias | **260** |
-| Contribuições nos últimos 30 dias | **79** |
-| Dias com atividade nos últimos 365 dias | **34** |
+| Contribuições nos últimos 365 dias | **271** |
+| Contribuições nos últimos 30 dias | **76** |
+| Dias com atividade nos últimos 365 dias | **36** |
 | Maior número de contribuições em um dia nesse período | **29** |
 
-<sub>Dados até 21/12/2026. Fonte: calendário de contribuições do GitHub. Atualização diária via GitHub Actions.</sub>
+<sub>Dados até 22/12/2026. Fonte: calendário de contribuições do GitHub. Atualização diária via GitHub Actions.</sub>
 <!-- ACTIVITY:END -->
 
 </details>
