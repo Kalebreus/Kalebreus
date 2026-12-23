@@ -6,6 +6,7 @@
   <a href="#sobre"><strong>SOBRE</strong></a> &nbsp; / &nbsp;
   <a href="#projetos"><strong>PROJETOS</strong></a> &nbsp; / &nbsp;
   <a href="#tecnologias"><strong>TECNOLOGIAS</strong></a> &nbsp; / &nbsp;
+  <a href="#certificados"><strong>CERTIFICADOS</strong></a> &nbsp; / &nbsp;
   <a href="#atividade"><strong>ATIVIDADE</strong></a> &nbsp; / &nbsp;
   <a href="#contato"><strong>CONTATO</strong></a>
 </p>
@@ -90,8 +91,27 @@ Quero explorar páginas interativas para personagens, narrativas digitais e proj
 
 <br>
 
+<a name="certificados"></a>
+## 04 / Certificados
+
+<p align="center">
+  <strong>DevQuest Frontend</strong><br>
+  Dev em Dobro · Mais de 80 horas · Concluído em 17 de setembro de 2025
+</p>
+
+<p align="center">
+  <a href="https://kalebreus.github.io/portifolio/certificados/frontend.pdf"><img src="https://raw.githubusercontent.com/Kalebreus/portifolio/main/certificados/frontend.jpg" width="540" alt="Certificado de conclusão do curso DevQuest Frontend de Jônatas José dos Santos. Abrir em PDF." /></a>
+</p>
+
+<p align="center">
+  <a href="https://kalebreus.github.io/portifolio/certificados/frontend.pdf"><strong>Abrir certificado em PDF ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://kalebreus.github.io/portifolio/#certificados">Ver todos os certificados ↗</a>
+</p>
+
+<br>
+
 <a name="atividade"></a>
-## 04 / Meu ritmo no GitHub
+## 05 / Meu ritmo no GitHub
 
 <a href="https://github.com/Kalebreus?tab=overview"><img src="./assets/activity-dashboard.svg" width="100%" alt="Hatsune Miku aparece e acena; em seguida, são revelados o calendário completo dos últimos 365 dias e os totais reais de contribuições de Kalebreus. Os valores também estão disponíveis na tabela abaixo." /></a>
 
@@ -116,7 +136,7 @@ Quero explorar páginas interativas para personagens, narrativas digitais e proj
 <br>
 
 <a name="contato"></a>
-## 05 / Conecte-se comigo
+## 06 / Conecte-se comigo
 
 <a href="https://www.linkedin.com/in/jonatas-jose-132963456/"><img src="./assets/web-contact.svg" width="100%" alt="Vamos construir algo com personalidade? Clique para conversar pelo LinkedIn." /></a>
 
