@@ -47,6 +47,22 @@ Sou **Jônatas José**, desenvolvedor Full Stack Júnior e criador de personagen
 <a name="projetos"></a>
 ## 02 / Projetos em destaque
 
+### 🐬 Clever Dolphin — Projeto principal
+
+<p align="left">
+  <a href="https://kalebreus.github.io/go-to-fiap/"><img src="https://raw.githubusercontent.com/Kalebreus/go-to-fiap/main/assets/clever-dolphin.svg" width="96" alt="Clever Dolphin — aplicativo educacional" /></a>
+</p>
+
+Criei o **Clever Dolphin** para ajudar quem quer estudar no próprio ritmo, seja com poucos minutos por dia ou com tempo para se aprofundar. É uma plataforma educacional gratuita, instalável no celular e pensada para facilitar a continuidade dos estudos, inclusive offline após a instalação.
+
+- **92 aulas e 256 questões autorais** com explicações e progressão por matéria.
+- **Marina**, professora virtual com exercícios e laboratório visual.
+- **Português e inglês**, perfil com recompensas e progresso local protegido por senha.
+
+`HTML` `CSS` `JavaScript` `TypeScript` `React` `PWA` &nbsp; **[Abrir o aplicativo ↗](https://kalebreus.github.io/go-to-fiap/)** · **[Explorar o código-fonte ↗](https://github.com/Kalebreus/go-to-fiap)**
+
+<br>
+
 <a href="https://github.com/Kalebreus/portifolio"><img src="./assets/web-project-portfolio.svg" width="100%" alt="01 — Portfólio pessoal: interface e presença digital" /></a>
 
 Apresentação profissional com trajetória, tecnologias e canais de contato.
